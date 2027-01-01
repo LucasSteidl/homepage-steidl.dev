@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página não encontrada | Lucas Steidl</title>
+    <meta name="description" content="A página que você procurou não foi encontrada.">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#05070d">
+
+    <!--
+        O GitHub Pages mostra este arquivo em QUALQUER endereço que não existe, inclusive em
+        subpastas (ex.: /homepage-Steidl.dev/a/b/c). Nesses casos os caminhos relativos
+        (css, js, img) quebrariam, então o pequeno script abaixo define o <base> só quando o
+        site está online:
+          - em github.io  -> usa a pasta do repositório (ex.: /homepage-Steidl.dev/)
+          - domínio próprio -> usa a raiz "/"
+          - no seu computador (arquivo, localhost, Live Server) -> não mexe em nada
+        Precisa ser inline e vir antes do CSS.
+    -->
+    <script>
+        (function () {
+            var h = location.hostname, base = "";
+            if (/\.github\.io$/.test(h)) base = "/" + location.pathname.split("/")[1] + "/";
+            else if (h && h !== "localhost" && h !== "127.0.0.1") base = "/";
+            if (base) document.write('<base href="' + base + '">');
+        })();
+    </script>
+
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="404.html#conteudo">Pular para o conteúdo</a>
+
+    <header class="header scrolled" id="header">
+        <nav class="nav container" aria-label="Menu principal">
+            <a href="index.html" class="logo">
+                <img src="img/logo.webp" alt="Steidl Dev - voltar ao início" width="804" height="310">
+            </a>
+
+            <button class="hamburger" id="hamburger" type="button"
+                    aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html#sobre">Sobre</a></li>
+                <li><a href="index.html#servicos">Serviços</a></li>
+                <li><a href="index.html#portfolio">Portfólio</a></li>
+                <li><a href="index.html#processo">Como funciona</a></li>
+                <li><a class="nav-cta" href="index.html#contato">Orçamento</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="conteudo" class="error-page">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container">
+            <p class="error-code" aria-hidden="true">404</p>
+            <h1>Ops! Essa página não foi encontrada.</h1>
+            <p class="error-text">O endereço pode ter sido digitado errado ou a página foi movida. Volte ao início ou veja o que posso fazer pelo seu negócio.</p>
+            <p class="error-path" id="caminho" hidden></p>
+
+            <div class="actions">
+                <a class="btn btn-primary" href="index.html">Voltar ao início</a>
+                <a class="btn btn-outline" href="index.html#portfolio">Ver projetos</a>
+            </div>
+
+            <ul class="error-links">
+                <li><a href="index.html#servicos">Serviços</a></li>
+                <li><a href="index.html#contato">Pedir orçamento</a></li>
+                <li><a href="https://wa.me/5511956374467" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+            </ul>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© <span id="ano">2027</span> Lucas Steidl. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucas Steidl | Desenvolvedor Front-End</title>
+    <meta name="description" content="Lucas Steidl, desenvolvedor front-end. Sites e landing pages responsivos com HTML5, CSS3 e JavaScript para empresas que querem vender mais.">
+    <meta name="theme-color" content="#05070d">
+
+    <!-- Compartilhamento (WhatsApp, LinkedIn, etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lucassteidl.github.io/homepage-Steidl.dev/">
+    <meta property="og:title" content="Lucas Steidl | Desenvolvedor Front-End">
+    <meta property="og:description" content="Sites e landing pages responsivos com HTML5, CSS3 e JavaScript.">
+    <meta property="og:image" content="https://lucassteidl.github.io/homepage-Steidl.dev/img/capa.jpg">
+
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Marca que o JavaScript está ativo (as animações só rodam com ele) -->
+    <script>document.documentElement.classList.add("js");</script>
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- ===== CABEÇALHO ===== -->
+    <header class="header" id="header">
+        <nav class="nav container" aria-label="Menu principal">
+            <a href="#inicio" class="logo">
+                <img src="img/logo.webp" alt="Steidl Dev - início" width="804" height="310">
+            </a>
+
+            <button class="hamburger" id="hamburger" type="button"
+                    aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#processo">Como funciona</a></li>
+                <li><a class="nav-cta" href="#contato">Orçamento</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="conteudo">
+
+        <!-- ===== TOPO ===== -->
+        <section class="hero" id="inicio">
+            <div class="hero-bg" aria-hidden="true"></div>
+            <div class="hero-content container">
+                <div class="hero-text">
+                    <p class="badge"><span class="dot"></span> Aceitando novos projetos</p>
+                    <h1>Transformo ideias em <span class="gradient-text">sites modernos</span> que atraem clientes.</h1>
+                    <p class="hero-description">Sites e landing pages rápidos, responsivos e bonitos em qualquer tela, feitos com HTML5, CSS3 e JavaScript.</p>
+                    <div class="actions">
+                        <a class="btn btn-primary" href="#contato">Solicitar orçamento</a>
+                        <a class="btn btn-outline" href="#portfolio">Ver projetos</a>
+                    </div>
+                    <ul class="hero-points">
+                        <li>Layout responsivo</li>
+                        <li>Código organizado</li>
+                        <li>Pensado para SEO</li>
+                    </ul>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="photo-frame">
+                        <img src="img/lucassteidl.webp" alt="Retrato de Lucas Steidl" width="672" height="1264" fetchpriority="high">
+                    </div>
+                    <span class="chip chip-1" aria-hidden="true">&lt;HTML5/&gt;</span>
+                    <span class="chip chip-2" aria-hidden="true">CSS3</span>
+                    <span class="chip chip-3" aria-hidden="true">JavaScript</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FAIXA DE TECNOLOGIAS ===== -->
+        <div class="marquee" aria-label="Tecnologias e práticas">
+            <ul class="marquee-track">
+                <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Design responsivo</li><li>SEO</li><li>GitHub</li>
+                <li aria-hidden="true">HTML5</li><li aria-hidden="true">CSS3</li><li aria-hidden="true">JavaScript</li><li aria-hidden="true">Design responsivo</li><li aria-hidden="true">SEO</li><li aria-hidden="true">GitHub</li>
+            </ul>
+        </div>
+
+        <!-- ===== SOBRE ===== -->
+        <section id="sobre" class="section">
+            <div class="container about reveal">
+                <div>
+                    <p class="kicker">Sobre mim</p>
+                    <h2>Um site bem feito é o seu melhor vendedor.</h2>
+                </div>
+                <div>
+                    <p>Meu nome é <strong>Lucas Steidl</strong> e sou desenvolvedor front-end. Crio sites para empresas que querem se apresentar bem na internet, com atenção ao código, ao desempenho e à experiência de quem navega, seja no celular ou no computador.</p>
+                    <ul class="tags" aria-label="Tecnologias">
+                        <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SERVIÇOS ===== -->
+        <section id="servicos" class="section section-alt">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="kicker">Serviços</p>
+                    <h2>O que posso fazer pelo seu negócio</h2>
+                </div>
+
+                <div class="grid grid-3">
+                    <article class="card service reveal">
+                        <span class="icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                        </span>
+                        <h3>Sites profissionais</h3>
+                        <p>Design moderno e responsivo para apresentar sua empresa com credibilidade.</p>
+                    </article>
+                    <article class="card service reveal">
+                        <span class="icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/></svg>
+                        </span>
+                        <h3>Landing pages</h3>
+                        <p>Páginas objetivas para campanhas e captação de contatos pelo WhatsApp.</p>
+                    </article>
+                    <article class="card service reveal">
+                        <span class="icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+                        </span>
+                        <h3>Otimização e desempenho</h3>
+                        <p>Ajustes para sites mais leves, rápidos e bem estruturados para as buscas.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PORTFÓLIO ===== -->
+        <section id="portfolio" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="kicker">Portfólio</p>
+                    <h2>Projetos que já saíram do papel</h2>
+                </div>
+
+                <div class="grid grid-2">
+                    <article class="card project reveal">
+                        <a class="project-shot" href="https://lucassteidl.github.io/rjhome/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                            <img src="img/projeto-nutricao.webp" alt="" width="1343" height="641" loading="lazy">
+                            <span class="shot-cta">Abrir site →</span>
+                        </a>
+                        <div class="project-body">
+                            <ul class="mini-tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+                            <h3>Site de nutrição</h3>
+                            <p>Página com apresentação profissional, menu de navegação e botão para agendar consulta.</p>
+                            <a class="link" href="https://lucassteidl.github.io/rjhome/" target="_blank" rel="noopener noreferrer">Ver site<span class="sr-only"> de nutrição</span> →</a>
+                        </div>
+                    </article>
+
+                    <article class="card project reveal">
+                        <a class="project-shot" href="https://lucassteidl.github.io/site-eletrica/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                            <img src="img/projeto-eletrica.webp" alt="" width="1343" height="635" loading="lazy">
+                            <span class="shot-cta">Abrir site →</span>
+                        </a>
+                        <div class="project-body">
+                            <ul class="mini-tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+                            <h3>Junior Elétrica</h3>
+                            <p>Site para serviços elétricos, com apresentação, lista de serviços, galeria e contato.</p>
+                            <a class="link" href="https://lucassteidl.github.io/site-eletrica/" target="_blank" rel="noopener noreferrer">Ver site<span class="sr-only"> Junior Elétrica</span> →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== COMO FUNCIONA ===== -->
+        <section id="processo" class="section section-alt">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="kicker">Como funciona</p>
+                    <h2>Do primeiro contato ao site no ar</h2>
+                </div>
+
+                <ol class="steps">
+                    <li class="step reveal"><span class="step-num">01</span><h3>Conversa</h3><p>Você conta o objetivo do site e o que precisa.</p></li>
+                    <li class="step reveal"><span class="step-num">02</span><h3>Proposta</h3><p>Combinamos escopo, prazo e valor antes de começar.</p></li>
+                    <li class="step reveal"><span class="step-num">03</span><h3>Desenvolvimento</h3><p>Construo o site e você acompanha o andamento.</p></li>
+                    <li class="step reveal"><span class="step-num">04</span><h3>Publicação</h3><p>O site vai ao ar e fica pronto para receber clientes.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ===== DIFERENCIAIS ===== -->
+        <section class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="kicker">Diferenciais</p>
+                    <h2>Por que trabalhar comigo</h2>
+                </div>
+                <ul class="grid grid-2 features">
+                    <li class="reveal"><span class="check" aria-hidden="true">✓</span>Código limpo e organizado</li>
+                    <li class="reveal"><span class="check" aria-hidden="true">✓</span>Atenção a SEO e desempenho</li>
+                    <li class="reveal"><span class="check" aria-hidden="true">✓</span>Design pensado para o objetivo do site</li>
+                    <li class="reveal"><span class="check" aria-hidden="true">✓</span>Entrega rápida e suporte contínuo</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== CONTATO ===== -->
+        <section id="contato" class="section contact">
+            <div class="container contact-box reveal">
+                <div class="contact-text">
+                    <p class="kicker">Contato</p>
+                    <h2>Vamos tirar seu projeto do papel?</h2>
+                    <p>Preencha os campos e a conversa continua pelo WhatsApp, com tudo já organizado.</p>
+                    <ul class="social">
+                        <li><a href="https://wa.me/5511956374467" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                        <li><a href="https://github.com/LucasSteidl" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                        <li><a href="https://instagram.com/steidl.dev" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                    </ul>
+                </div>
+
+                <form class="form" id="contactForm" novalidate>
+                    <label for="nome">Seu nome</label>
+                    <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Como posso te chamar?" required>
+
+                    <label for="tipo">Tipo de site</label>
+                    <select id="tipo" name="tipo">
+                        <option>Site institucional</option>
+                        <option>Landing page</option>
+                        <option>Reformar um site existente</option>
+                        <option>Ainda não sei</option>
+                    </select>
+
+                    <label for="mensagem">Conte sobre o projeto</label>
+                    <textarea id="mensagem" name="mensagem" rows="4" placeholder="Ramo da empresa, prazo, ideias..."></textarea>
+
+                    <p class="form-error" id="formError" role="alert" hidden>Informe seu nome para continuar.</p>
+                    <button class="btn btn-primary btn-block" type="submit">Enviar pelo WhatsApp</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© <span id="ano">2026</span> Lucas Steidl. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Botão flutuante do WhatsApp -->
+    <a class="whats-float" href="https://wa.me/5511956374467?text=Ol%C3%A1%20Lucas%2C%20vi%20seu%20site%20e%20gostaria%20de%20um%20or%C3%A7amento."
+       target="_blank" rel="noopener noreferrer" aria-label="Falar pelo WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.43 15.1L2 22l5.04-1.58A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .94.98-2.92-.2-.31a8.2 8.2 0 1 1 6.72 3.62Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.17.25-.64.8-.78.96-.14.17-.29.18-.53.06a6.7 6.7 0 0 1-1.97-1.22 7.4 7.4 0 0 1-1.36-1.69c-.14-.25 0-.38.1-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.17 0-.43.06-.65.31-.22.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.16-.47-.28Z"/></svg>
+    </a>
+</body>
+</html>
