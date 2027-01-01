@@ -2,7 +2,7 @@
 
 Portfólio de Lucas Steidl, desenvolvedor front-end.
 
-**Site:** https://lucassteidl.github.io/homepage-Steidl.dev/
+**Site:** https://lucassteidl.github.io/homepage-steidl.dev/
 
 ## Tecnologias
 HTML5, CSS3 e JavaScript.
